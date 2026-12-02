@@ -10,6 +10,8 @@ repositories {
 }
 
 dependencies {
+    implementation("tools.jackson.module:jackson-module-kotlin:3.3.+")
+    implementation("tools.jackson.dataformat:jackson-dataformat-yaml:3.3.+")
 }
 
 kotlin {
