@@ -1,0 +1,11 @@
+part1:
+  input: &shared_input |
+    #.#.#
+    .....
+    #.#.#
+    .....
+    #.#.#
+  result: 5
+part2:
+  input: *shared_input
+  result: 6
