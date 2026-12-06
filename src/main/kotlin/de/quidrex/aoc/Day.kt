@@ -18,19 +18,23 @@ abstract class Day {
         val spec = objectMapper.readValue(readResource("$basePath-spec.yml"), DaySpec::class.java)
         val input = readResource("$basePath-input.txt")
 
-        val part1TestResult = solvePart1(spec.part1.input)
-        println("Part 1 Test: ${formatTestResult(part1TestResult, spec.part1.result)}")
-        if (part1TestResult != spec.part1.result) {
-            return
+        if (spec.part1 != null) {
+            val part1TestResult = solvePart1(spec.part1.input)
+            println("Part 1 Test: ${formatTestResult(part1TestResult, spec.part1.result)}")
+            if (part1TestResult != spec.part1.result) {
+                return
+            }
         }
 
         val part1RealResult = solvePart1(input)
         println("Part 1 Real: $part1RealResult")
 
-        val part2TestResult = solvePart2(spec.part2.input)
-        println("Part 2 Test: ${formatTestResult(part2TestResult, spec.part2.result)}")
-        if (part2TestResult != spec.part2.result) {
-            return
+        if (spec.part2 != null) {
+            val part2TestResult = solvePart2(spec.part2.input)
+            println("Part 2 Test: ${formatTestResult(part2TestResult, spec.part2.result)}")
+            if (part2TestResult != spec.part2.result) {
+                return
+            }
         }
 
         val part2RealResult = solvePart2(input)
