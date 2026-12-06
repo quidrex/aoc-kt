@@ -1,0 +1,6 @@
+part1:
+  input: &shared_input "[9] [*9] [/2] [1->9] [oct] [bksp]"
+  result: 4268
+part2:
+  input: *shared_input
+  result: 35332647
